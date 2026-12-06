@@ -7,7 +7,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=3">
+  <link rel="stylesheet" href="../styles.css">
+  <script>
+    (function () {
+      var host = location.hostname;
+      if (host === "localhost" || host === "127.0.0.1") return;
+      document.documentElement.classList.add("access-pending");
+    })();
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -166,5 +173,6 @@
   <footer class="site-footer">
     <div class="site-footer__inner">Лаборатория цифровых историй · занятие 3</div>
   </footer>
+  <script src="../access.js"></script>
 </body>
 </html>

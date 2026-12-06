@@ -9,6 +9,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      var host = location.hostname;
+      if (host === "localhost" || host === "127.0.0.1") return;
+      document.documentElement.classList.add("access-pending");
+    })();
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -67,26 +74,23 @@
     </section>
 
     <section class="section">
-      <p class="week-label">Неделя 1 · Учимся видеть кадр</p>
+      <p class="week-label">Блок 1 · Учимся видеть кадр</p>
       <div class="lesson-list">
         <a class="lesson-item" href="lessons/01-shot-sizes.html">
           <span class="lesson-item__num">01</span>
           <span class="lesson-item__title">Крупности и планы</span>
-          <span class="lesson-item__meta">Готово</span>
         </a>
         <a class="lesson-item" href="lessons/02-composition.html">
           <span class="lesson-item__num">02</span>
           <span class="lesson-item__title">Композиция кадра</span>
-          <span class="lesson-item__meta">Готово</span>
         </a>
         <a class="lesson-item" href="lessons/03-angle-lens.html">
           <span class="lesson-item__num">03</span>
           <span class="lesson-item__title">Ракурс, перспектива и объектив</span>
-          <span class="lesson-item__meta">Готово</span>
         </a>
       </div>
 
-      <p class="week-label">Неделя 2 · Камера и свет</p>
+      <p class="week-label">Блок 2 · Камера и свет</p>
       <div class="lesson-list">
         <div class="lesson-item is-soon">
           <span class="lesson-item__num">04</span>
@@ -105,7 +109,7 @@
         </div>
       </div>
 
-      <p class="week-label">Неделя 3 · Движение и сцена</p>
+      <p class="week-label">Блок 3 · Движение и сцена</p>
       <div class="lesson-list">
         <div class="lesson-item is-soon">
           <span class="lesson-item__num">07</span>
@@ -124,7 +128,7 @@
         </div>
       </div>
 
-      <p class="week-label">Неделя 4 · История</p>
+      <p class="week-label">Блок 4 · История</p>
       <div class="lesson-list">
         <div class="lesson-item is-soon">
           <span class="lesson-item__num">10</span>
@@ -150,5 +154,6 @@
       Лаборатория цифровых историй · черновик курса. Картинки и референсы добавляем по мере сборки уроков.
     </div>
   </footer>
+  <script src="access.js"></script>
 </body>
 </html>
