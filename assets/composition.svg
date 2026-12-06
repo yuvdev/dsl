@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" viewBox="0 0 1100 420" role="img" aria-label="Композиция: правило третей и центр">
+  <defs>
+    <style>
+      .frame { fill: #14161c; stroke: #3a3f4a; stroke-width: 2; }
+      .grid { stroke: #d4a017; stroke-width: 2; stroke-dasharray: 6 5; opacity: 0.85; }
+      .label { font-family: Georgia, 'Times New Roman', serif; font-size: 22px; fill: #ece8e1; }
+      .hint { font-family: Helvetica, Arial, sans-serif; font-size: 13px; fill: #9a958c; }
+      .person { fill: none; stroke: #ece8e1; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+      .dot { fill: #d4a017; }
+    </style>
+  </defs>
+
+  <g transform="translate(40,20)">
+    <rect class="frame" width="480" height="300" rx="4"/>
+    <line class="grid" x1="160" y1="16" x2="160" y2="284"/>
+    <line class="grid" x1="320" y1="16" x2="320" y2="284"/>
+    <line class="grid" x1="16" y1="100" x2="464" y2="100"/>
+    <line class="grid" x1="16" y1="200" x2="464" y2="200"/>
+    <circle class="dot" cx="160" cy="100" r="5"/>
+    <circle class="dot" cx="320" cy="100" r="5"/>
+    <circle class="dot" cx="160" cy="200" r="5"/>
+    <circle class="dot" cx="320" cy="200" r="5"/>
+    <g class="person" transform="translate(320,145)">
+      <circle cx="0" cy="-42" r="18"/>
+      <line x1="0" y1="-24" x2="0" y2="35"/>
+      <line x1="0" y1="-5" x2="-28" y2="18"/>
+      <line x1="0" y1="-5" x2="28" y2="18"/>
+      <line x1="0" y1="35" x2="-18" y2="85"/>
+      <line x1="0" y1="35" x2="18" y2="85"/>
+    </g>
+    <text class="label" x="240" y="340" text-anchor="middle">Правило третей</text>
+    <text class="hint" x="240" y="362" text-anchor="middle">объект на линии или в точке пересечения</text>
+  </g>
+
+  <g transform="translate(580,20)">
+    <rect class="frame" width="480" height="300" rx="4"/>
+    <line class="grid" x1="240" y1="16" x2="240" y2="284"/>
+    <line class="grid" x1="16" y1="150" x2="464" y2="150"/>
+    <circle class="dot" cx="240" cy="150" r="5"/>
+    <g class="person" transform="translate(240,145)">
+      <circle cx="0" cy="-42" r="18"/>
+      <line x1="0" y1="-24" x2="0" y2="35"/>
+      <line x1="0" y1="-5" x2="-28" y2="18"/>
+      <line x1="0" y1="-5" x2="28" y2="18"/>
+      <line x1="0" y1="35" x2="-18" y2="85"/>
+      <line x1="0" y1="35" x2="18" y2="85"/>
+    </g>
+    <text class="label" x="240" y="340" text-anchor="middle">Центральная композиция</text>
+    <text class="hint" x="240" y="362" text-anchor="middle">когда нужна симметрия или прямой акцент</text>
+  </g>
+</svg>

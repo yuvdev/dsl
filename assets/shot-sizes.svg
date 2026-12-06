@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Четыре крупности плана">
+  <defs>
+    <style>
+      .frame { fill: #14161c; stroke: #3a3f4a; stroke-width: 2; }
+      .label { font-family: Georgia, 'Times New Roman', serif; font-size: 22px; fill: #ece8e1; }
+      .hint { font-family: Helvetica, Arial, sans-serif; font-size: 13px; fill: #9a958c; }
+      .person { fill: none; stroke: #ece8e1; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+      .accent { fill: #d4a017; }
+      .mute { stroke: #3a3f4a; }
+    </style>
+  </defs>
+
+  <g transform="translate(20,20)">
+    <rect class="frame" width="270" height="220" rx="4"/>
+    <text class="label" x="135" y="268" text-anchor="middle">Общий план</text>
+    <text class="hint" x="135" y="290" text-anchor="middle">человек + пространство</text>
+    <line class="mute" x1="30" y1="170" x2="240" y2="170" stroke-width="2"/>
+    <rect class="mute" x="40" y="50" width="40" height="55" rx="3" fill="none" stroke-width="2"/>
+    <rect class="mute" x="190" y="70" width="35" height="40" rx="3" fill="none" stroke-width="2"/>
+    <g class="person" transform="translate(135,95)">
+      <circle cx="0" cy="-48" r="12"/>
+      <line x1="0" y1="-36" x2="0" y2="10"/>
+      <line x1="0" y1="-20" x2="-22" y2="0"/>
+      <line x1="0" y1="-20" x2="22" y2="0"/>
+      <line x1="0" y1="10" x2="-16" y2="55"/>
+      <line x1="0" y1="10" x2="16" y2="55"/>
+    </g>
+  </g>
+
+  <g transform="translate(315,20)">
+    <rect class="frame" width="270" height="220" rx="4"/>
+    <text class="label" x="135" y="268" text-anchor="middle">Средний план</text>
+    <text class="hint" x="135" y="290" text-anchor="middle">примерно по пояс</text>
+    <g class="person" transform="translate(135,145)">
+      <circle cx="0" cy="-70" r="22"/>
+      <line x1="0" y1="-48" x2="0" y2="40"/>
+      <line x1="0" y1="-20" x2="-40" y2="20"/>
+      <line x1="0" y1="-20" x2="40" y2="20"/>
+      <line x1="-90" y1="55" x2="90" y2="55" stroke="#d4a017" stroke-width="2" stroke-dasharray="6 5"/>
+    </g>
+  </g>
+
+  <g transform="translate(610,20)">
+    <rect class="frame" width="270" height="220" rx="4"/>
+    <text class="label" x="135" y="268" text-anchor="middle">Крупный план</text>
+    <text class="hint" x="135" y="290" text-anchor="middle">лицо / объект крупно</text>
+    <g class="person" transform="translate(135,125)">
+      <circle cx="0" cy="-20" r="48"/>
+      <circle cx="-16" cy="-28" r="4" fill="#ece8e1" stroke="none"/>
+      <circle cx="16" cy="-28" r="4" fill="#ece8e1" stroke="none"/>
+      <path d="M -14 0 Q 0 12 14 0" fill="none"/>
+      <line x1="0" y1="28" x2="0" y2="70"/>
+      <line x1="-55" y1="55" x2="55" y2="55" stroke="#d4a017" stroke-width="2" stroke-dasharray="6 5"/>
+    </g>
+  </g>
+
+  <g transform="translate(905,20)">
+    <rect class="frame" width="270" height="220" rx="4"/>
+    <text class="label" x="135" y="268" text-anchor="middle">Детальный план</text>
+    <text class="hint" x="135" y="290" text-anchor="middle">одна важная деталь</text>
+    <g transform="translate(135,110)">
+      <ellipse cx="-10" cy="10" rx="55" ry="35" fill="none" stroke="#ece8e1" stroke-width="3"/>
+      <path d="M -40 -5 Q -20 -35 10 -20" fill="none" stroke="#ece8e1" stroke-width="3" stroke-linecap="round"/>
+      <circle class="accent" cx="25" cy="5" r="14"/>
+      <circle cx="25" cy="5" r="4" fill="#14161c" stroke="none"/>
+      <text x="25" y="55" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#9a958c">пуговица / фактура</text>
+    </g>
+  </g>
+</svg>
