@@ -6,6 +6,11 @@
   }
 
   if (local) {
+    document.querySelectorAll("a.lesson-item.is-soon").forEach(function (link) {
+      link.classList.remove("is-soon");
+      var meta = link.querySelector(".lesson-item__meta");
+      if (meta) meta.remove();
+    });
     reveal();
     return;
   }
@@ -45,12 +50,15 @@
       link.removeAttribute("href");
       link.setAttribute("aria-disabled", "true");
       link.classList.add("is-locked");
-      if (link.classList.contains("lesson-item") && !link.querySelector(".lesson-item__meta")) {
-        var meta = document.createElement("span");
-        meta.className = "lesson-item__meta";
-        meta.textContent = "Скоро";
-        link.appendChild(meta);
+      if (link.classList.contains("lesson-item")) {
         link.classList.add("is-soon");
+        var meta = link.querySelector(".lesson-item__meta");
+        if (!meta) {
+          meta = document.createElement("span");
+          meta.className = "lesson-item__meta";
+          link.appendChild(meta);
+        }
+        meta.textContent = "Скоро";
       }
     });
 
