@@ -48,7 +48,7 @@
       if (link.classList.contains("lesson-item") && !link.querySelector(".lesson-item__meta")) {
         var meta = document.createElement("span");
         meta.className = "lesson-item__meta";
-        meta.textContent = "Закрыто";
+        meta.textContent = "Скоро";
         link.appendChild(meta);
         link.classList.add("is-soon");
       }
@@ -64,7 +64,7 @@
     var home = location.pathname.indexOf("/lessons/") !== -1 ? "../index.html" : "index.html";
     var note = document.createElement("main");
     note.className = "access-locked";
-    note.innerHTML = '<p class="eyebrow">Закрыто</p><h1>Занятие ещё не открыто</h1><p><a class="btn" href="' + home + '">К программе</a></p>';
+    note.innerHTML = '<p class="eyebrow">Скоро</p><h1>Занятие ещё не открыто</h1><p><a class="btn" href="' + home + '">К программе</a></p>';
     main.insertAdjacentElement("afterend", note);
   }
 })();
