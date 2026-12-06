@@ -402,6 +402,15 @@ a:hover {
   .media-grid--films {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
+
+  .media-slot:has(.media-card:only-child) {
+    width: fit-content;
+    max-width: 100%;
+  }
+
+  .media-slot:has(.media-card:only-child) .media-grid--films {
+    grid-template-columns: minmax(0, 22rem);
+  }
 }
 
 .media-grid--carousel {
