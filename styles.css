@@ -378,6 +378,22 @@ a:hover {
   grid-template-columns: 1fr;
 }
 
+.media-grid--pair {
+  grid-template-columns: 1fr;
+}
+
+.media-grid--pair .media-card img {
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center 28%;
+}
+
+@media (min-width: 720px) {
+  .media-grid--pair {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
 @media (min-width: 720px) {
   .media-grid--films {
     grid-template-columns: repeat(3, minmax(0, 1fr));

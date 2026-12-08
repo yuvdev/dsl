@@ -1,7 +1,7 @@
 {
   "lessons": [
     { "file": "01-shot-sizes.html", "available": true },
-    { "file": "02-composition.html", "available": false },
+    { "file": "02-composition.html", "available": true },
     { "file": "03-angle-lens.html", "available": false }
   ]
 }
